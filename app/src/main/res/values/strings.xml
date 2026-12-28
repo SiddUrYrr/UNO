@@ -1,0 +1,198 @@
+<resources>
+    <string name="app_name">UNO Mobile</string>
+
+    <!-- Common -->
+    <string name="action_back">Back</string>
+    <string name="action_close">Close</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_skip">Skip</string>
+    <string name="phase_one_badge">PHASE 1 · LOCAL UI</string>
+
+    <!-- Splash -->
+    <string name="splash_tagline">Fast. Strategic. Unpredictable.</string>
+    <string name="splash_tap_to_start">Tap anywhere to enter</string>
+
+    <!-- Home -->
+    <string name="home_play_online">Play Online</string>
+    <string name="home_play_online_sub">Quick match with 2–8 players</string>
+    <string name="home_create_room">Create Room</string>
+    <string name="home_create_room_sub">Host &amp; customize rules</string>
+    <string name="home_join_room">Join Room</string>
+    <string name="home_join_room_sub">Enter a room code</string>
+    <string name="home_play_bots">Play with Bots</string>
+    <string name="home_play_bots_sub">Coming soon · placeholder</string>
+    <string name="home_settings">Settings</string>
+    <string name="home_bots_dialog_title">Practice with Bots</string>
+    <string name="home_bots_dialog_body">Offline AI opponents are planned for a future phase. For now, jump into the interactive mock table via Play Online or Create Room.</string>
+    <string name="home_preview_table">Open Demo Table</string>
+
+    <!-- Create Room -->
+    <string name="create_room_title">Create Room</string>
+    <string name="create_room_subtitle">Configure match settings before inviting friends.</string>
+    <string name="create_room_name_label">Room Name</string>
+    <string name="create_room_name_hint">Friday Night Cards</string>
+    <string name="create_room_max_players">Max Players</string>
+    <string name="create_room_turn_timer">Turn Timer</string>
+    <string name="create_room_house_rules">House Rules</string>
+    <string name="create_room_rule_stacking">Stack +2 / +4</string>
+    <string name="create_room_rule_stacking_sub">Chain draw penalties to the next seat</string>
+    <string name="create_room_rule_jump_in">Jump-In</string>
+    <string name="create_room_rule_jump_in_sub">Play an exact matching card out of turn</string>
+    <string name="create_room_rule_seven_zero">7-0 Swap</string>
+    <string name="create_room_rule_seven_zero_sub">7 swaps a hand; 0 rotates all hands</string>
+    <string name="create_room_private_label">Private Room</string>
+    <string name="create_room_private_sub">Invite-only access with room code</string>
+    <string name="create_room_cta">Create Lobby</string>
+
+    <!-- Join Room -->
+    <string name="join_room_title">Join Room</string>
+    <string name="join_room_subtitle">Enter a 6-character code or pick a sample lobby below.</string>
+    <string name="join_room_code_label">Room Code</string>
+    <string name="join_room_code_hint">e.g. UNO842</string>
+    <string name="join_room_cta">Join Lobby</string>
+    <string name="join_room_error_length">Enter a 4 to 8 character room code.</string>
+    <string name="join_room_sample_rooms">Open Sample Lobbies</string>
+
+    <!-- Lobby -->
+    <string name="lobby_title">Multiplayer Lobby</string>
+    <string name="lobby_room_code_label">ROOM CODE</string>
+    <string name="lobby_copy_code">Copy</string>
+    <string name="lobby_copied_feedback">Room code %1$s copied</string>
+    <string name="lobby_share_invite">Share</string>
+    <string name="lobby_share_text">Join my UNO Mobile lobby! Room code: %1$s</string>
+    <string name="lobby_players_header">Players (%1$d/%2$d)</string>
+    <string name="lobby_add_demo_player">+ Demo Seat</string>
+    <string name="lobby_remove_demo_player">- Remove</string>
+    <string name="lobby_ready">Ready</string>
+    <string name="lobby_not_ready">Waiting</string>
+    <string name="lobby_toggle_ready_on">I\'m Ready</string>
+    <string name="lobby_toggle_ready_off">Cancel Ready</string>
+    <string name="lobby_start_game">Start Game</string>
+    <string name="lobby_need_more_players">Need at least 2 players ready</string>
+    <string name="lobby_host_badge">HOST</string>
+    <string name="lobby_empty_slot">Open Seat</string>
+    <string name="lobby_mock_note">Simulated players · No live connection</string>
+
+    <!-- Game Table -->
+    <string name="table_draw_pile">DRAW</string>
+    <string name="table_draw_button">Draw Card</string>
+    <string name="table_uno_button">UNO!</string>
+    <string name="table_uno_called">UNO CALLED</string>
+    <string name="table_catch_button">CATCH!</string>
+    <string name="table_your_turn">Your Turn</string>
+    <string name="table_waiting_turn">%1$s\'s Turn</string>
+    <string name="table_direction_cw">Clockwise</string>
+    <string name="table_direction_ccw">Counter-Clockwise</string>
+    <string name="table_preview_controls">Demo</string>
+    <string name="table_preview_sheet_title">Phase 1 Interaction Preview</string>
+    <string name="table_preview_sheet_sub">Trigger any UNO state immediately with mock data.</string>
+    <string name="table_playable_count">%1$d playable</string>
+
+    <!-- Wild & Draw & UNO overlays -->
+    <string name="wild_picker_title">Choose Next Color</string>
+    <string name="wild_picker_subtitle">Active play continues in your chosen color</string>
+    <string name="color_red">Red</string>
+    <string name="color_yellow">Yellow</string>
+    <string name="color_green">Green</string>
+    <string name="color_blue">Blue</string>
+    <string name="draw_penalty_two_title">Draw Two Incoming!</string>
+    <string name="draw_penalty_four_title">Wild Draw Four!</string>
+    <string name="draw_penalty_stack">Stack +%1$d</string>
+    <string name="draw_penalty_accept">Draw %1$d Cards</string>
+    <string name="draw_penalty_challenge">Challenge Bluff</string>
+    <string name="uno_banner_called">%1$s shouted UNO!</string>
+    <string name="uno_banner_forgot">%1$s has 1 card left!</string>
+
+    <!-- Results -->
+    <string name="results_title">Match Complete</string>
+    <string name="results_winner_label">CHAMPION</string>
+    <string name="results_standings">Final Standings</string>
+    <string name="results_play_again">Play Again</string>
+    <string name="results_back_home">Back to Home</string>
+    <string name="results_stat_rounds">Rounds</string>
+    <string name="results_stat_cards">Cards Played</string>
+    <string name="results_stat_special">Specials</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_audio">Audio &amp; Haptics</string>
+    <string name="settings_sound_fx">Sound Effects</string>
+    <string name="settings_music">Ambient Music</string>
+    <string name="settings_haptics">Haptic Feedback</string>
+    <string name="settings_volume">Master Volume</string>
+    <string name="settings_section_gameplay">Gameplay</string>
+    <string name="settings_auto_sort">Auto-Sort Hand</string>
+    <string name="settings_highlight_playable">Highlight Playable Cards</string>
+    <string name="settings_fan_layout">Fanned Card Layout</string>
+    <string name="settings_section_table">Table Theme</string>
+    <string name="settings_section_profile">Player Profile</string>
+    <string name="settings_display_name">Display Name</string>
+    <string name="settings_section_about">About Phase 1</string>
+    <string name="settings_version_label">Version 1.0.0 · UI Preview</string>
+    <string name="settings_phase_note">Networking with OkHttp WebSocket is intentionally deferred to Phase 2. All lobbies, players, and match states run locally with mock data.</string>
+
+    <!-- Phase 2C Remote Mode -->
+    <string name="badge_mock_mode">MOCK · LOCAL</string>
+    <string name="badge_remote_mode">REMOTE · LIVE</string>
+    <string name="home_play_online_remote_sub">Join or create a room on your server</string>
+    <string name="home_resume_room">Resume Room %1$s</string>
+    <string name="home_resume_room_sub">Reconnect to your saved session</string>
+
+    <string name="settings_section_server">Multiplayer Server</string>
+    <string name="settings_mode_mock">Mock (Offline)</string>
+    <string name="settings_mode_remote">Remote Server</string>
+    <string name="settings_server_url_label">Server URL</string>
+    <string name="settings_server_url_hint">wss://your-server.example</string>
+    <string name="settings_server_url_help">Enter the URL of a running jackerle/uno server. No default server is hardcoded.</string>
+    <string name="settings_server_connect">Connect</string>
+    <string name="settings_server_disconnect">Disconnect</string>
+    <string name="settings_version_remote_label">Version 1.0.0 · Remote Ready</string>
+    <string name="settings_phase_remote_note">Connected via raw RFC 6455 WebSocket (/ws) with server-authoritative rules. Session tokens stay redacted in DataStore.</string>
+
+    <string name="conn_disconnected">Disconnected</string>
+    <string name="conn_connecting">Connecting...</string>
+    <string name="conn_connected">Connected</string>
+    <string name="conn_reconnecting">Reconnecting (attempt %1$d)...</string>
+    <string name="conn_kicked">Removed from room by host</string>
+    <string name="conn_replaced">Session opened on another device</string>
+    <string name="conn_retry">Retry</string>
+
+    <string name="create_room_subtitle_remote">Choose room settings. A 5-character code is generated by the server.</string>
+    <string name="create_room_target_score">Target Score</string>
+    <string name="create_room_timer_off">Off</string>
+    <string name="create_room_score_single">1 Rd</string>
+    <string name="create_room_submitting">Creating...</string>
+
+    <string name="join_room_subtitle_remote">Enter the 5-character room code shared by your host.</string>
+    <string name="join_room_code_hint_remote">e.g. K7M2P</string>
+    <string name="join_room_submitting">Joining...</string>
+
+    <string name="lobby_add_bot">+ Bot</string>
+    <string name="lobby_kick_player">Kick %1$s</string>
+    <string name="lobby_waiting_for_host">Waiting for host to start</string>
+    <string name="lobby_waiting_all_ready">Waiting for all players to be ready</string>
+    <string name="lobby_starting">Starting match...</string>
+    <string name="lobby_host_settings_note">Host controls</string>
+    <string name="lobby_remote_settings_summary">Target %1$s · Turn %2$s</string>
+    <string name="lobby_empty_remote">Waiting for friends to join with the room code.</string>
+    <string name="lobby_leave_room">Leave</string>
+
+    <string name="table_pass_button">Pass</string>
+    <string name="table_round_badge">R%1$d</string>
+    <string name="table_waiting_server">Waiting for opponent...</string>
+    <string name="wild_starter_title">Starter Wild Card</string>
+    <string name="wild_starter_subtitle">Choose the opening color to begin the round</string>
+    <string name="reveal_hand_title">%1$s\'s Hand</string>
+    <string name="reveal_hand_subtitle">Private reveal — visible only to you</string>
+
+    <string name="results_round_title">Round %1$d Complete</string>
+    <string name="results_next_round">Next Round</string>
+    <string name="results_back_lobby">Back to Lobby</string>
+    <string name="results_waiting_host">Waiting for host...</string>
+    <string name="results_reason_empty">Cleared hand</string>
+    <string name="results_reason_forfeit">Won by forfeit</string>
+    <string name="results_stat_target">Target</string>
+    <string name="results_stat_players">Players</string>
+    <string name="results_leave_room">Leave Room</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "UNO Mobile",
+  "description": "A native Android multiplayer UNO card game with dark navy gaming aesthetics, interactive lobby, table, and card animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
